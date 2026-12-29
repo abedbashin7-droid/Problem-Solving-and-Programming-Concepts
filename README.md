@@ -40,3 +40,10 @@ Every challenge follows a uniform 3-file structure:
 First-Semester Computer Science Student • [@abedbashin7-droid](https://github.com/abedbashin7-droid)
 
 ---
+
+### License
+
+SPDX-License-Identifier: LicenseRef-MITNC-1.1
+Rights-Reserved: TDM reserved under EU 2019/790 Art. 4(3), subject to LICENSE
+
+---
