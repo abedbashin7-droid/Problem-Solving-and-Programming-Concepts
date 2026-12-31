@@ -1,0 +1,45 @@
+==================================================
+PROGRAM: Diamond Pattern Generator
+TYPE: Self-Exercise / Practice Problem
+SUBJECT: Problem Solving and Programming Concepts
+==================================================
+
+1. PROBLEM STATEMENT:
+Design a program that accepts an integer size from the user and displays a symmetrical diamond shape constructed using spaces and asterisks (*).
+
+2. LOGIC ANALYSIS:
+- Inputs: Integer size (N).
+- Loop Structure:
+  * Upper Triangle (Rows 1 to size):
+    - Spaces: size - array
+    - Stars: 2 * array - 1
+  * Lower Triangle (Rows size - 1 down to 1):
+    - Spaces: size - array
+    - Stars: 2 * array - 1
+- Variables: Integer size, array, column.
+
+3. PSEUDOCODE:
+Step 1: Start
+Step 2: Declare Integer size, array, column
+Step 3: Display "The size of the diamond that you want to draw: "
+Step 4: Input size
+Step 5: For array = 1 To size Step 1
+            For column = 1 To (size - array) Step 1
+                Display " "
+            End For
+            For column = 1 To (2 * array - 1) Step 1
+                Display "*"
+            End For
+            Display Newline
+        End For
+Step 6: For array = (size - 1) To 1 Step -1
+            For column = 1 To (size - array) Step 1
+                Display " "
+            End For
+            For column = 1 To (2 * array - 1) Step 1
+                Display "*"
+            End For
+            Display Newline
+        End For
+Step 7: End
+==================================================
