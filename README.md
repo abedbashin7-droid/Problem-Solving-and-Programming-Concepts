@@ -15,20 +15,21 @@ Documented solutions, assignments, and self-practice exercises developed during 
     - `division-handling-zero` — Defensive programming & division-by-zero validation.
     - `comparing-two-numbers` — Relational comparison logic (Maximum, Minimum, Equal).
     - `number-checking` — Tri-state evaluation (Positive, Negative, Zero).
-    - `sorting-three-numbers` — Ascending numerical sorting algorithm.
     - `sorting-three-names` — Alphabetical string sorting (lexicographical comparison).
     - `login-system` — User authentication logic.
-    - `branch-highest-profit` — Evaluating maximum branch profits & tracking equality ties.
   - **Chapter 4: Repetition Structures**
+    - `branch-highest-profit` — Evaluating maximum branch profits & tracking equality ties.
     - `diamond-pattern-generator` — Symmetrical pattern rendering using nested `For` loops.
 
 - 📝 **Quizzes**
-  - **Week 02**
+  - **Quiz 1**
     - `GPA Calculator` — Weighted grade point average calculations.
 
 - 🚀 **Personal Exercises**
   - **Chapter 3: Decision Structures and Boolean Logic**
+    - `sorting-three-numbers` — Ascending numerical sorting algorithm.
     - `month-lookup-select-case` — Multi-way branching using `Select Case` structures.
+  - **Chapter 4: Repetition Structures**
     - `multi-utility-system` — Modular CLI app combining Calculator, Sorter, & Menus.
 
 ---
