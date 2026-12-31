@@ -28,7 +28,7 @@ Documented solutions, assignments, and self-practice exercises developed during 
 ### 🧩 Documentation Flow
 
 Every challenge follows a uniform 3-file structure:
-1. **`README.md`**: Problem statement, logical analysis, and an embedded [Mermaid.js](https://mermaid.js.org/) flowchart.
+1. **`README.md`**: Problem statement, logical analysis, pseudocode design, and an embedded [Mermaid.js](https://mermaid.js.org/) flowchart.
 2. **`pseudocode.txt`**: Clean, language-independent pseudocode.
 3. **`mermaid.js`**: Raw diagram source code.
 
