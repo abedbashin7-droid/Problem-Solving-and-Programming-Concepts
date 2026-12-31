@@ -1,4 +1,4 @@
-# Problem Solving & Programming Concepts
+# 💡 Problem Solving & Programming Concepts
 
 > Algorithmic logic, structured pseudocode, and flowcharts for foundational computer science concepts.
 
