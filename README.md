@@ -8,20 +8,28 @@ Documented solutions, assignments, and self-practice exercises developed during 
 
 ### 📁 Contents & Topics
 
-- **Academic Assignments**
-  - `reverse-two-digit-number` — Arithmetic operations & Modulus (`MOD`)
-  - `division-handling-zero` — Input validation & division-by-zero handling
-  - `comparing-two-numbers` — Relational comparisons (Max, Min, Equal)
-  - `number-checking` — Tri-state logic (Positive, Negative, Zero)
-  - `sorting-three-numbers` — Ascending numerical sorting
-  - `sorting-three-names` — Alphabetical string comparison
-  - `login-system` — Authentication with Boolean logic (`AND`)
+- 📚 **Academic Assignments**
+  - **Chapter 2: Input, Processing, and Output**
+    - `reverse-two-digit-number` — Digit extraction using Modulus (`MOD`) & Integer Division (`/`).
+  - **Chapter 3: Decision Structures and Boolean Logic**
+    - `division-handling-zero` — Defensive programming & division-by-zero validation.
+    - `comparing-two-numbers` — Relational comparison logic (Maximum, Minimum, Equal).
+    - `number-checking` — Tri-state evaluation (Positive, Negative, Zero).
+    - `sorting-three-numbers` — Ascending numerical sorting algorithm.
+    - `sorting-three-names` — Alphabetical string sorting (lexicographical comparison).
+    - `login-system` — User authentication logic.
+    - `branch-highest-profit` — Evaluating maximum branch profits & tracking equality ties.
+  - **Chapter 4: Repetition Structures**
+    - `diamond-pattern-generator` — Symmetrical pattern rendering using nested `For` loops.
 
-- **Quizzes**
-  - `GPA Calculator` — Weighted calculations & formula logic
+- 📝 **Quizzes**
+  - **Week 02**
+    - `GPA Calculator` — Weighted grade point average calculations.
 
-- **Personal Exercises**
-  - `month-lookup-select-case` — Multi-way branching using `Select Case`
+- 🚀 **Personal Exercises**
+  - **Chapter 3: Decision Structures and Boolean Logic**
+    - `month-lookup-select-case` — Multi-way branching using `Select Case` structures.
+    - `multi-utility-system` — Modular CLI app combining Calculator, Sorter, & Menus.
 
 ---
 
