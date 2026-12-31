@@ -48,7 +48,3 @@ Every project directory follows a uniform 3-file standard:
 First-Semester Computer Science Student • @abedbashin7-droid
 
 ---
-
-### 📜 License
-
-This repository is open-sourced under the MIT License.
